@@ -1,0 +1,14 @@
+# Build artifacts
+*.exe
+*.o
+*.obj
+*.out
+/build/
+
+# IDE and editor temporary files
+*.layout
+*.swp
+*~
+
+# Local files
+/local/
